@@ -56,7 +56,7 @@ More on my [Google Scholar profile](https://scholar.google.com/citations?user=QB
 
 ---
 
-<img src="assets/mochi.jpeg" align="right" width="135" alt="Mochi, my chocolate-brown cat and unofficial research assistant" />
+<img src="mochi.jpeg" align="right" width="135" alt="Mochi, my chocolate-brown cat and unofficial research assistant" />
 
 ### Mochi | Chief Research Assistant
 
