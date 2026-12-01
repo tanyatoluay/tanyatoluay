@@ -45,8 +45,6 @@ Charité – Universitätsmedizin Berlin · idalab · Philips · Novartis · Uni
 ![Git](https://img.shields.io/badge/Git-9D7888?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-526B8C?style=flat-square&logo=jupyter&logoColor=white)
 
-**Domain-specific:** Bioconductor · tidyverse · R Shiny · PortPy · pyRadPlan · CVXPY
-
 ## Selected publications & presentations
 
 - **2026** · [The Chicken or The Egg? Causal Inference Methods for CrossLagged Effects in Longitudinal Panel Data](https://indico3.conference4me.psnc.pl/event/101/contributions/12150/) · Central European Network Conference (abstract)
