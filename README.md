@@ -1,4 +1,4 @@
-# Tanya Toluay-Coşkun
+# Hi, I'm Tanya! 👋
 
 **Bioinformatician · Data Scientist · PhD Student**  
 Boğaziçi University | Istanbul, Türkiye
@@ -8,7 +8,7 @@ Boğaziçi University | Istanbul, Türkiye
 
 ## About me
 
-I'm a bioinformatician doing a PhD in Data Science and Artificial Intelligence at Boğaziçi University. My background is in clinical data science, with experience in academic research, biotech, pharmaceuticals and healthcare consulting.
+I'm a bioinformatician doing a PhD in Data Science and Artificial Intelligence at Boğaziçi University. My background is in bioinformatics, with experience in academic research, biotech, pharmaceuticals and healthcare consulting.
 
 These days, I'm working on AI-assisted radiotherapy treatment planning. Before that, I spent quite a bit of time with gene expression data, clinical prediction models and longitudinal data. Different datasets, familiar debugging problems.
 
@@ -58,7 +58,7 @@ More on my [Google Scholar profile](https://scholar.google.com/citations?user=QB
 
 <img src="mochi.jpeg" align="right" width="135" alt="Mochi, my chocolate-brown cat and unofficial research assistant" />
 
-### Mochi | Chief Research Assistant
+### Mochi | My Research Assistant
 
 Specializes in keyboard interrupts and unsolicited peer review. Employed full-time with a competitive benefits package of lactose-free milk, treats and unlimited paid nap leave. Has yet to contribute a single line of code.
 
