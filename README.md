@@ -27,8 +27,8 @@ These days, I'm working on AI-assisted radiotherapy treatment planning. Before t
 
 - PhD, Data Science and AI · Boğaziçi University (2026–present)
 - MSc, Bioinformatics · Freie Universität Berlin (2023–2026)
-- BSc, Bioinformatics · University of Primorska (2018–2022)
 - AI in Healthcare specialization · Stanford University School of Medicine (2022)
+- BSc, Bioinformatics · University of Primorska (2018–2022)
 
 **Previously**
 
