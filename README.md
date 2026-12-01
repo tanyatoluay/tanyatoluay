@@ -1,4 +1,4 @@
-# Tanya Deniz Toluay Coşkun
+# Tanya Toluay-Coşkun
 
 **Bioinformatician · Data Scientist · PhD Student**  
 Boğaziçi University | Istanbul, Türkiye
