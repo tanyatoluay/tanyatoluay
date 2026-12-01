@@ -32,14 +32,7 @@ These days, I'm working on AI-assisted radiotherapy treatment planning. Before t
 
 **Previously**
 
-<img src="assets/idalab.png" alt="idalab" width="64" align="left" />
-
-**idalab** · Data Science Consultant Trainee  
-Berlin, Germany · 2024–2026
-
-<br clear="all" />
-
-Charité – Universitätsmedizin Berlin · Philips · Novartis · University Medical Center Ljubljana
+Charité – Universitätsmedizin Berlin · idalab · Philips · Novartis · University Medical Center Ljubljana
 
 ## Tools I actually use
 
