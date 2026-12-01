@@ -8,7 +8,7 @@ Boğaziçi University | Istanbul, Türkiye
 
 ## About me
 
-I'm a bioinformatician doing a PhD in Data Science and Artificial Intelligence at Boğaziçi University. My background is in bioinformatics, with experience in academic research, biotech, pharmaceuticals and healthcare consulting.
+I'm a bioinformatician doing a PhD in Data Science and Artificial Intelligence at Boğaziçi University. My background is in healthcare applications, with experience in academic research, biotech, pharmaceuticals and healthcare consulting.
 
 These days, I'm working on AI-assisted radiotherapy treatment planning. Before that, I spent quite a bit of time with gene expression data, clinical prediction models and longitudinal data. Different datasets, familiar debugging problems.
 
